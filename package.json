@@ -1,0 +1,21 @@
+{
+  "name": "crud-rest-api",
+  "version": "1.0.0",
+  "description": "CRUD application",
+  "license": "ISC",
+  "author": "Priyam",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dns": "^0.2.2",
+    "dotenv": "^17.4.0",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3",
+    "nodemon": "^3.1.14"
+  }
+}

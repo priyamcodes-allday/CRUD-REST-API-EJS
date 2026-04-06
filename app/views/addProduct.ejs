@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Add Product</title>
+  </head>
+
+  <body class="bg-gray-100 p-10">
+    <h1 class="text-3xl font-bold mb-6 text-center">Add Product</h1>
+
+    <form
+      action="/product/create"
+      method="POST"
+      class="max-w-lg mx-auto bg-white p-6 rounded shadow space-y-4"
+    >
+      <!-- Name -->
+      <input
+        type="text"
+        name="name"
+        placeholder="Product Name"
+        class="w-full border p-2 rounded"
+        required
+        minlength="3"
+      />
+
+      <!-- Price -->
+      <input
+        type="number"
+        name="price"
+        placeholder="Price"
+        class="w-full border p-2 rounded"
+        required
+      />
+
+      <!-- Category -->
+      <input
+        type="text"
+        name="category"
+        placeholder="Category"
+        class="w-full border p-2 rounded"
+        required
+      />
+
+      <!-- Size (comma separated) -->
+      <input
+        type="text"
+        name="size"
+        placeholder="Sizes (S,M,L)"
+        class="w-full border p-2 rounded"
+        required
+      />
+
+      <!-- Color -->
+      <input
+        type="text"
+        name="color"
+        placeholder="Colors (Red,Blue)"
+        class="w-full border p-2 rounded"
+        required
+      />
+
+      <!-- Description -->
+      <textarea
+        name="description"
+        placeholder="Description"
+        class="w-full border p-2 rounded"
+        minlength="20"
+        required
+      ></textarea>
+
+      <!-- Submit -->
+      <button
+        type="submit"
+        class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 w-full"
+      >
+        Create Product
+      </button>
+    </form>
+  </body>
+</html>

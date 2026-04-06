@@ -1,0 +1,19 @@
+1. npm i dotenv, ejs, express, mongoose, nodemon
+
+2. set up the app.js and start the server.
+
+3. connect the app with mongodb.
+
+4. make the model.
+
+5. make a common status code file for showing staus codes.
+
+6. make the controllers.
+
+7. make the routes.
+
+8. check with every step if things are working properly or not.
+
+
+
+make the controllers
